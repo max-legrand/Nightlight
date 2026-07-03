@@ -1,0 +1,14 @@
+.{
+    .name = .nightlight,
+    .version = "0.0.0",
+    .fingerprint = 0x83982457c2d90de0, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "install.ps1",
+        "install.sh",
+    },
+}
